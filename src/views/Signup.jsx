@@ -160,26 +160,18 @@ const Signup = () => {
   
     try {
       const userCredential = await createUserWithEmailAndPassword(auth, email, password);
-      toast.success('Signup successful! Redirecting to login...');
-      navigate('/');
       await setDoc(doc(db, 'users', userCredential.user.uid), {
         email,
         appName,
         news,
         createdAt: new Date(),
       });
-  
-      // Show toast
+
       toast.success('Signup successful! Redirecting to login...');
-  
-      // Delay redirect
       setTimeout(() => {
         navigate('/');
-      }, 2000);
-  
-      //  OPTIONAL: If you want to show modal as well, keep this
-      // setShowSuccess(true); // Use either modal or toast+redirect
-  
+      }, 1200);
+
     } catch (err) {
       setError(err.message);
     }

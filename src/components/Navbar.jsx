@@ -142,7 +142,7 @@ const Navbar = () => {
           <option>EN</option>
           <option>ES</option>
         </LangSelect>
-        <OutlinedButton as="a" href="https://t.me/rebranded_support" target="_blank" rel="noreferrer">
+        <OutlinedButton as="a" href="https://t.me/rebranded_support" target="_blank" rel="noopener noreferrer">
           <span role="img" aria-label="telegram">💬</span> Join Telegram
         </OutlinedButton>
       </Right>

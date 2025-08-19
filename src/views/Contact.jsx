@@ -303,7 +303,7 @@ const Contact = () => {
                 <ContactDetails>
                   <MethodTitle>Live Chat</MethodTitle>
                   <MethodInfo>Chat with our team</MethodInfo>
-                  <MethodLink href="#" onClick={() => window.open('https://t.me/rebranded_support')}>
+                  <MethodLink href="https://t.me/rebranded_support" target="_blank" rel="noopener noreferrer">
                     Start Chat
                   </MethodLink>
                 </ContactDetails>
@@ -314,7 +314,7 @@ const Contact = () => {
                 <ContactDetails>
                   <MethodTitle>Telegram</MethodTitle>
                   <MethodInfo>Join our channel</MethodInfo>
-                  <MethodLink href="https://t.me/rebranded_support" target="_blank">
+                  <MethodLink href="https://t.me/rebranded_support" target="_blank" rel="noopener noreferrer">
                     @rebranded_support
                   </MethodLink>
                 </ContactDetails>
@@ -325,7 +325,7 @@ const Contact = () => {
                 <ContactDetails>
                   <MethodTitle>Website</MethodTitle>
                   <MethodInfo>Visit our main site</MethodInfo>
-                  <MethodLink href="https://rebranded.com" target="_blank">
+                  <MethodLink href="https://rebranded.com" target="_blank" rel="noopener noreferrer">
                     rebranded.com
                   </MethodLink>
                 </ContactDetails>
@@ -339,13 +339,13 @@ const Contact = () => {
               Our support team is available 24/7 to assist you with any questions or issues.
             </SupportSubtitle>
             <SupportButtons>
-              <SupportButton primary onClick={() => window.open('https://t.me/rebranded_support')}>
+              <SupportButton primary onClick={() => window.open('https://t.me/rebranded_support', '_blank', 'noopener,noreferrer')}>
                 💬 Start Live Chat
               </SupportButton>
-              <SupportButton onClick={() => window.open('mailto:support@rebranded.com')}>
+              <SupportButton onClick={() => window.open('mailto:support@rebranded.com', '_blank', 'noopener,noreferrer')}>
                 📧 Send Email
               </SupportButton>
-              <SupportButton onClick={() => window.open('https://t.me/rebranded_support')}>
+              <SupportButton onClick={() => window.open('https://t.me/rebranded_support', '_blank', 'noopener,noreferrer')}>
                 📱 Join Telegram
               </SupportButton>
             </SupportButtons>
